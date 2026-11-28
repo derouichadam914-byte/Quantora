@@ -1,0 +1,9 @@
+{
+  "name": "quantora",
+  "version": "1.0.0",
+  "description": "Private workspace where ChatGPT, Gemini, Claude and DeepSeek work together",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
